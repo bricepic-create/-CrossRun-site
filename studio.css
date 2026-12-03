@@ -121,8 +121,8 @@
 /* Riviera Sport: blue leads; the same citrus accent marks actions and progress. */
 :root{--studio-ink:#111b30;--studio-navy:#101c35;--studio-blue:#163edb;--studio-mint:#e1fa53;--studio-paper:#f2f6fc;--studio-muted:#415269;--studio-line:#d8e2ee}
 .studio-head{border-bottom-color:var(--studio-line);color:var(--studio-ink)}
-.studio-head .studio-download{background:var(--studio-mint);color:var(--studio-ink);box-shadow:inset 0 0 0 1px #19243a18}
-.studio-head .studio-download:hover{background:#d2ed39;color:var(--studio-ink)}
+.studio-head .studio-download{background:var(--studio-blue);color:#fff}
+.studio-head .studio-download:hover{background:#112eaa;color:#fff}
 .studio-head nav a:hover{color:var(--studio-blue)}
 .studio-home :is(.front,.product,.exp-studio) h2 em,.studio-home .front h1 em,.studio-home .meet-heading h2 em,.studio-detail h1 em{color:var(--studio-blue)}
 .studio-home .front{background:linear-gradient(148deg,#e6effc,var(--studio-paper) 72%,#eef3fb)}
@@ -156,7 +156,7 @@
 .atlas-map img{display:block;width:100%;height:auto;aspect-ratio:20/17;object-fit:contain;background:#172944}
 .atlas-map .atlas-blue{background:#386bca}
 .atlas-map .atlas-coral{background:#c85747}
-.atlas-map .atlas-shared{background:#e1fa53;outline:1px solid #536724}
+.atlas-map .atlas-shared{background:var(--studio-mint);outline:2px solid var(--studio-navy)}
 .atlas-map figcaption a{text-underline-offset:2px}
 .atlas-map.discovery-map-card figcaption small{color:#536275;line-height:1.55}
 
