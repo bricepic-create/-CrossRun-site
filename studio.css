@@ -151,3 +151,13 @@
 .studio-home .palette-blue{left:18%;top:8%;transform:rotate(6deg)}
 .studio-home .palette-pink{left:17%;top:8%;transform:rotate(1deg)}
 .studio-home .palette-yellow{left:15%;top:9%;transform:rotate(-4deg)}
+
+/* Cannes crossing atlas: keep the complete map visible at every width. */
+.atlas-map img{display:block;width:100%;height:auto;aspect-ratio:20/17;object-fit:contain;background:#172944}
+.atlas-map .atlas-blue{background:#386bca}
+.atlas-map .atlas-coral{background:#c85747}
+.atlas-map .atlas-shared{background:#e1fa53;outline:1px solid #536724}
+.atlas-map figcaption a{text-underline-offset:2px}
+.atlas-map.discovery-map-card figcaption small{color:#536275;line-height:1.55}
+
+.studio-home .atlas-map{scroll-margin-top:125px}
