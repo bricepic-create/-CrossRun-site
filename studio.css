@@ -105,3 +105,49 @@
  .studio-head nav a{display:inline-flex;align-items:center;min-height:32px;font-size:.81rem}
  .studio-home :is(section[id],.app-feature,article[id],.art-note){scroll-margin-top:114px}
 }
+
+/* Fan the app's Color palettes; the full green artwork stays in front. */
+.studio-home .palette-card{position:absolute;z-index:1;display:block;width:70%;height:78%;border:1px solid var(--glint);border-radius:4%;background:linear-gradient(150deg,var(--light),var(--tone) 38%);box-shadow:0 3px 7px #070d20a0;transform-origin:45% 88%}
+.studio-home .palette-black{--tone:#0d0d0d;--light:#292929;--glint:#828891;left:22%;top:10%;transform:rotate(12deg)}
+.studio-home .palette-violet{--tone:#7c35e9;--light:#bc78f8;--glint:#c390fb;left:20%;top:8%;transform:rotate(8deg)}
+.studio-home .palette-blue{--tone:#168bfa;--light:#55baff;--glint:#8bd0ff;left:18%;top:7%;transform:rotate(3deg)}
+.studio-home .palette-pink{--tone:#ff559d;--light:#ff94be;--glint:#ffafd2;left:15%;top:7%;transform:rotate(-3deg)}
+.studio-home .palette-yellow{--tone:#edca54;--light:#f1d15d;--glint:#ffe597;left:12%;top:9%;transform:rotate(-8deg)}
+.studio-home .print-city .print-ghost-solar{width:77%;height:83%;top:5%;left:0;right:auto;transform:rotate(-10deg);opacity:.83;filter:drop-shadow(0 3px 6px #0008)}
+.studio-home .print-city .print-ghost-horizon{width:76%;height:88%;top:4%;right:1%;transform:rotate(9deg);opacity:.92;filter:drop-shadow(0 3px 6px #0008)}
+.studio-home .print-color .print-art{inset:10% auto 0 4%;width:92%;height:89%}
+.studio-home .print-city .print-art{inset:10% auto 0 7%;width:87%;height:89%}
+
+/* Riviera Sport: blue leads; the same citrus accent marks actions and progress. */
+:root{--studio-ink:#111b30;--studio-navy:#101c35;--studio-blue:#163edb;--studio-mint:#e1fa53;--studio-paper:#f2f6fc;--studio-muted:#415269;--studio-line:#d8e2ee}
+.studio-head{border-bottom-color:var(--studio-line);color:var(--studio-ink)}
+.studio-head .studio-download{background:var(--studio-mint);color:var(--studio-ink);box-shadow:inset 0 0 0 1px #19243a18}
+.studio-head .studio-download:hover{background:#d2ed39;color:var(--studio-ink)}
+.studio-head nav a:hover{color:var(--studio-blue)}
+.studio-home :is(.front,.product,.exp-studio) h2 em,.studio-home .front h1 em,.studio-home .meet-heading h2 em,.studio-detail h1 em{color:var(--studio-blue)}
+.studio-home .front{background:linear-gradient(148deg,#e6effc,var(--studio-paper) 72%,#eef3fb)}
+.studio-home .front-stage{border:1px solid #fff9}
+.studio-home .front-label span{color:var(--studio-mint);font-weight:850}
+.studio-home .front-actions .btn.cobalt{background:var(--studio-blue);color:#fff;border-radius:8px}
+.studio-home .front-actions .btn.cobalt:hover{background:#112eaa}
+.studio-home .front-actions .text-link{color:var(--studio-blue);font-weight:750}
+.studio-home .exp-studio{background:#fff;border-top:1px solid var(--studio-line)}
+.studio-home .exp-choice{background:var(--studio-paper);border-color:var(--studio-line)}
+.studio-home .exp-choice:hover{border-color:var(--studio-blue)}
+.studio-home .exp-showcase,.studio-detail .exp-detail-stat{background:radial-gradient(ellipse at 87% 14%,#284b88 0,transparent 70%),var(--studio-navy)}
+.studio-home .run-prints,.studio-foot{background:var(--studio-navy)}
+.studio-home .run-prints{background:radial-gradient(ellipse at 78% 36%,#233a64,transparent 65%),var(--studio-navy)}
+.studio-home .prints-copy h2 em,.studio-home .prints-copy a{color:var(--studio-mint)}
+.studio-home .install{background:var(--studio-blue)}
+.studio-home .install h2 em{color:var(--studio-mint)}
+.studio-home .install .btn.white{background:var(--studio-mint);border-color:var(--studio-mint);color:var(--studio-ink)}
+.studio-home .install .fine{color:#eef2ff}
+.studio-product .page-hero,.studio-detail{background:linear-gradient(148deg,#e6effc,var(--studio-paper) 74%)}
+.studio-product :is(.page-hero,.coach-cta,.android-layout) a.button:not(.secondary){background:var(--studio-blue);color:#fff}
+.studio-product :is(.page-hero,.coach-cta,.android-layout) a.button:not(.secondary):hover{background:#112eaa}
+.studio-home .palette-card{width:63%;height:72%}
+.studio-home .palette-black{left:23%;top:12%;transform:rotate(12deg)}
+.studio-home .palette-violet{left:21%;top:9%;transform:rotate(9deg)}
+.studio-home .palette-blue{left:18%;top:8%;transform:rotate(6deg)}
+.studio-home .palette-pink{left:17%;top:8%;transform:rotate(1deg)}
+.studio-home .palette-yellow{left:15%;top:9%;transform:rotate(-4deg)}
