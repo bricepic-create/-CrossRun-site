@@ -161,3 +161,15 @@
 .atlas-map.discovery-map-card figcaption small{color:#536275;line-height:1.55}
 
 .studio-home .atlas-map{scroll-margin-top:125px}
+
+/* Shortcuts on the home page: one concrete benefit per moment of the run. */
+.front-roadmap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding-block:20px}
+.front-roadmap a{display:grid;grid-template-columns:32px minmax(0,1fr) auto;align-items:center;gap:12px;padding:12px 14px;min-height:56px;border:1px solid #dfe7f3;border-radius:12px;background:#fff;color:var(--studio-ink);text-decoration:none}
+.front-roadmap a:hover{border-color:var(--studio-blue);background:#f5f8ff}
+.front-roadmap a:focus-visible{outline:2px solid var(--studio-blue);outline-offset:3px}
+.front-roadmap strong,.front-roadmap small{display:block;line-height:1.35}
+.front-roadmap small{color:#40536a}
+.roadmap-index{display:grid;place-items:center;min-height:31px;border-radius:8px;background:#eef3ff;color:#163edb;font-size:.8rem;font-weight:800}
+.roadmap-arrow{color:#163edb}
+.route-explainer[id]{scroll-margin-top:110px}
+@media(max-width:720px){.front-roadmap{grid-template-columns:1fr;gap:7px;padding-block:12px}.front-roadmap a{padding:9px 11px}}

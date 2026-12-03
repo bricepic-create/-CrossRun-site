@@ -59,8 +59,8 @@ def near(points, lon, lat):
     return min(points, key=lambda p: (p[0]-lon)**2 + (p[1]-lat)**2)
 
 svg = ['''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="850" viewBox="0 25 1000 850">
-<title>Toi et Lina, un kilomètre en commun à Cannes</title>
-<desc>Exemple : ton parcours en bleu, celui de Lina en corail, et le kilomètre partagé en jaune. Données © contributeurs OpenStreetMap, itinéraires d’exemple calculés avec Valhalla.</desc>
+<title>Marc et Lina, un kilomètre en commun à Cannes</title>
+<desc>Exemple : le parcours de Marc en bleu, celui de Lina en corail, et le kilomètre partagé en jaune. Données © contributeurs OpenStreetMap, itinéraires d’exemple calculés avec Valhalla.</desc>
 <defs>
 <linearGradient id="sea" x1="155" y1="645" x2="240" y2="875" gradientUnits="userSpaceOnUse"><stop stop-color="#6fb1b2"/><stop offset=".58" stop-color="#43888f"/><stop offset="1" stop-color="#255c73"/></linearGradient>
 <linearGradient id="land" x1="100" y1="40" x2="510" y2="720" gradientUnits="userSpaceOnUse"><stop stop-color="#f8f3e5"/><stop offset="1" stop-color="#eae0cb"/></linearGradient>
@@ -97,7 +97,7 @@ for points, color, width in [(paul[:i+1],coral,8), (paul[j:],coral,8),
 
 svg += [node(a,lime), node(b,lime)]
 svg += [
-    portrait('paul', 'Toi', blue, 549, 181, near(laura[k:], 6.9927, 43.5578)),
+    portrait('paul', 'Marc', blue, 549, 181, near(laura[k:], 6.9927, 43.5578)),
     portrait('laura', 'Lina', coral, 65, 622, near(paul[:i+1], 6.9778, 43.5472)),
 ]
 mx,my = xy(common[len(common)//2])

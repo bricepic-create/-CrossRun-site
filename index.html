@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#f0f4fa">
   <link rel="canonical" href="https://crossrunapp.fr/">
   <meta property="og:title" content="CrossRun — On s’est croisé sur CrossRun">
-<meta property="og:description" content="Chaque sortie révèle un peu plus ta ville. Explore Cannes et garde une carte de ta course.">
+<meta property="og:description" content="Explore ta ville à chaque sortie. Explore Cannes et garde une carte de ta course.">
 <meta property="og:image:alt" content="CrossRun : Explorer illustré de Cannes et tracés de course.">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://crossrunapp.fr/assets/crossrun-share-explorer-20261203.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="CrossRun — On s’est croisé sur CrossRun">
-<meta name="twitter:description" content="Chaque sortie révèle un peu plus ta ville.">
+<meta name="twitter:description" content="Explore ta ville à chaque sortie.">
 <meta name="twitter:image" content="https://crossrunapp.fr/assets/crossrun-share-explorer-20261203.jpg">
   <meta name="description" content="CrossRun, application de running à essayer gratuitement : enregistre tes courses, explore ta ville, prépare tes parcours et retrouve les runners que tu as croisés.">
   <title>CrossRun — On s’est croisé sur CrossRun</title>
@@ -24,7 +24,7 @@
   <link rel="preload" href="assets/BarlowCondensed-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="riviera.css?v=explorer-20261203">
   <script defer src="riviera.js?v=explorer-20261203"></script>
-  <link rel="stylesheet" href="/studio.css?v=crossrun-bleu-20261203">
+  <link rel="stylesheet" href="/studio.css?v=parcours-clair-20261203">
 </head>
 <body class="studio-home">
   <a class="skip" href="#contenu">Aller au contenu</a>
@@ -38,7 +38,7 @@
   </svg>
   <header class="studio-head"><div class="studio-wrap studio-head-inner">
   <a class="studio-brand" href="/" aria-label="CrossRun, accueil"><img src="/assets/crossrun-logo.svg" width="1540" height="224" alt="CrossRun"></a>
-  <nav aria-label="Navigation principale"><a href="#explorer">Explorer</a><a href="#defis">Expéditions</a><a href="#partager">Cartes</a><a href="#principe">Le Wave</a></nav>
+  <nav aria-label="Navigation principale"><a href="#explorer">Explorer</a><a href="#defis">Expéditions</a><a href="#partager">Cartes</a><a href="#principe">Croisements</a></nav>
   <a class="studio-download" href="#telecharger">Essayer CrossRun</a>
 </div></header>
   <main id="contenu">
@@ -47,8 +47,8 @@
         <div class="front-copy">
           <p class="kicker"><i class="slashes" aria-hidden="true"></i>L’appli de running CrossRun</p>
           <h1 id="hero-title">On court.<br>On se <em>recroise.</em></h1>
-          <p class="front-lead">Chaque sortie révèle un peu plus ta ville.</p>
-          <p class="front-note">Enregistre tes sorties, découvre de nouvelles rues et donne à tes kilomètres un objectif qui te motive.</p>
+          <p class="front-lead">Explore ta ville à chaque sortie.</p>
+          <p class="front-note">Retrouve tes runs sur une même carte, découvre de nouvelles rues et vois, après ta sortie, qui a partagé une partie de ton parcours.</p>
           <div class="front-actions"><a class="btn cobalt" href="https://testflight.apple.com/join/s9TwKQZC"><svg aria-hidden="true"><use href="#phone"/></svg>iPhone · TestFlight</a><a class="text-link" href="/android/">Android · Bêta</a></div>
           <p class="fine">Bêta gratuite · 18 ans et plus</p>
         </div>
@@ -61,6 +61,11 @@
         </figure>
       </div>
     </section>
+    <nav class="wrap front-roadmap" aria-label="Découvrir CrossRun en trois étapes">
+      <a href="/decouvrir/#guidage"><span class="roadmap-index" aria-hidden="true">01</span><span><strong>Avant le run</strong><small>Choisis ton parcours</small></span><span class="roadmap-arrow" aria-hidden="true">↗</span></a>
+      <a href="#parcours"><span class="roadmap-index" aria-hidden="true">02</span><span><strong>Pendant le run</strong><small>Suis ton itinéraire au GPS</small></span><span class="roadmap-arrow" aria-hidden="true">↗</span></a>
+      <a href="#principe"><span class="roadmap-index" aria-hidden="true">03</span><span><strong>Après le run</strong><small>Retrouve tes croisements</small></span><span class="roadmap-arrow" aria-hidden="true">↗</span></a>
+    </nav>
     <section class="exp-studio" id="defis" aria-labelledby="exp-title">
       <div class="studio-wrap exp-studio-inner">
         <div class="exp-story">
@@ -116,12 +121,12 @@
     <section id="principe" class="wrap section meet" aria-labelledby="meet-title">
       <div class="meet-heading"><p class="kicker"><i class="slashes" aria-hidden="true"></i>Le croisement</p><h2 id="meet-title">Un bout de chemin<br><em>en commun.</em></h2></div>
       <div class="meet-text" id="wave">
-        <p>En bleu, ta sortie. En corail, celle de Lina. Vous avez couru <strong>1 km ensemble</strong> : après ta sortie, tu peux lui envoyer un Wave. Si Lina accepte, vous pouvez discuter.</p>
+        <p>Marc et Lina ont couru <strong>1 km sur le même trajet au même moment</strong>. Après la sortie, l’un peut envoyer un Wave. La discussion s’ouvre seulement si l’autre accepte.</p>
         <p class="wave-privacy">Le mode filles réserve la découverte du profil aux autres coureuses, lors des nouveaux croisements. <a class="text-link" href="/confidentialite/">Options de confidentialité</a></p>
       </div>
       <figure class="map atlas-map" id="croisements">
-        <a class="zoom" href="/assets/cannes-croisement-toi-lina.webp" data-caption="Ton parcours en bleu, celui de Lina en corail. En jaune, le kilomètre que vous avez couru ensemble." aria-label="Agrandir la carte des deux parcours"><img src="/assets/cannes-croisement-toi-lina.webp" width="1400" height="1190" loading="lazy" decoding="async" alt="Deux coureurs à Cannes-La Bocca : ton avatar sur le parcours bleu, Lina sur le parcours corail. Le jaune indique le kilomètre couru en commun."><span class="zoom-mark"><svg aria-hidden="true"><use href="#expand"/></svg></span></a>
-        <figcaption><span><b class="swatch atlas-blue" aria-hidden="true"></b>Ton parcours</span><span><b class="swatch atlas-coral" aria-hidden="true"></b>Le parcours de Lina</span><span><b class="swatch atlas-shared" aria-hidden="true"></b>1 km en commun</span><small class="map-credit">Cannes-La Bocca · Parcours d’exemple · <a href="https://www.openstreetmap.org/copyright">© contributeurs OpenStreetMap</a></small></figcaption>
+        <a class="zoom" href="/assets/cannes-croisement-marc-lina.webp" data-caption="Marc en bleu, Lina en corail. En jaune, leur kilomètre en commun." aria-label="Agrandir la carte des deux parcours"><img src="/assets/cannes-croisement-marc-lina.webp" width="1400" height="1190" loading="lazy" decoding="async" alt="À Cannes-La Bocca, Marc court sur le tracé bleu et Lina sur le tracé corail. En jaune, leur kilomètre en commun."><span class="zoom-mark"><svg aria-hidden="true"><use href="#expand"/></svg></span></a>
+        <figcaption><span><b class="swatch atlas-blue" aria-hidden="true"></b>Le parcours de Marc</span><span><b class="swatch atlas-coral" aria-hidden="true"></b>Le parcours de Lina</span><span><b class="swatch atlas-shared" aria-hidden="true"></b>1 km en commun</span><small class="map-credit">Cannes-La Bocca · Parcours d’exemple · <a href="https://www.openstreetmap.org/copyright">© contributeurs OpenStreetMap</a></small></figcaption>
       </figure>
     </section>
     <section class="install" id="telecharger" aria-labelledby="install-title"><div class="wrap install-inner">
