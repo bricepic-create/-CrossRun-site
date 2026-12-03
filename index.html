@@ -6,21 +6,24 @@
   <meta name="theme-color" content="#f0f4fa">
   <link rel="canonical" href="https://crossrunapp.fr/">
   <meta property="og:title" content="CrossRun — On s’est croisé sur CrossRun">
-<meta property="og:description" content="Enregistre ta course, retrouve les kilomètres partagés et échange si vous le souhaitez.">
+<meta property="og:description" content="Chaque sortie révèle un peu plus ta ville. Explore Cannes et garde une carte de ta course.">
+<meta property="og:image:alt" content="CrossRun : Explorer illustré de Cannes et tracés de course.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CrossRun">
 <meta property="og:url" content="https://crossrunapp.fr/">
-<meta property="og:image" content="https://crossrunapp.fr/assets/crossrun-share-v6-left.jpg">
+<meta property="og:image" content="https://crossrunapp.fr/assets/crossrun-share-explorer-20261203.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="CrossRun — On s’est croisé sur CrossRun">
-<meta name="twitter:description" content="Retrouve les runners croisés sur ton parcours.">
-<meta name="twitter:image" content="https://crossrunapp.fr/assets/crossrun-share-v6-left.jpg">
-  <meta name="description" content="CrossRun, application de running 100 % gratuite : enregistre tes courses, explore ta ville, prépare tes parcours et retrouve les runners que tu as croisés.">
+<meta name="twitter:description" content="Chaque sortie révèle un peu plus ta ville.">
+<meta name="twitter:image" content="https://crossrunapp.fr/assets/crossrun-share-explorer-20261203.jpg">
+  <meta name="description" content="CrossRun, application de running à essayer gratuitement : enregistre tes courses, explore ta ville, prépare tes parcours et retrouve les runners que tu as croisés.">
   <title>CrossRun — On s’est croisé sur CrossRun</title>
   <link rel="icon" type="image/svg+xml" href="assets/crossrun-logo.svg">
   <link rel="preload" href="assets/BarlowCondensed-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="riviera.css">
-  <script defer src="riviera.js"></script>
+  <link rel="stylesheet" href="riviera.css?v=explorer-20261203">
+  <script defer src="riviera.js?v=explorer-20261203"></script>
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
@@ -35,28 +38,43 @@
   <header class="mast">
     <div class="wrap mast-inner">
       <a class="brand" href="#contenu" aria-label="CrossRun, accueil"><img src="assets/crossrun-logo.svg" width="1540" height="224" alt="CrossRun app"></a>
-      <nav aria-label="Navigation principale"><a href="#principe">Le Wave</a><a href="#fonctionnalites">Dans l’appli</a><a href="#partager">Après la course</a></nav>
+      <nav aria-label="Navigation principale"><a href="#explorer">Explorer</a><a href="#partager">Cartes de course</a><a href="#principe">Le Wave</a></nav>
       <a class="btn small" href="#telecharger"><svg aria-hidden="true"><use href="#download"/></svg>Télécharger</a>
     </div>
   </header>
   <main id="contenu">
-    <section class="hero" aria-labelledby="hero-title">
-      <figure class="hero-photo">
-        <picture><source media="(max-width: 700px)" srcset="assets/croisette-760.webp"><img src="assets/croisette.webp" width="1440" height="1080" alt="Deux coureurs se croisent sur le front de mer de Cannes au crépuscule." fetchpriority="high"></picture>
-        <figcaption><svg aria-hidden="true"><use href="#pin"/></svg>Cannes, Côte d’Azur</figcaption>
-      </figure>
-      <div class="wrap hero-wrap">
-        <div class="hero-copy">
-          <p class="kicker"><i class="slashes" aria-hidden="true"></i>Application 100 % gratuite</p>
-          <h1 id="hero-title">On court.<br>On se<br> <em>recroise.</em></h1>
-          <p class="hero-intro">Vos chemins se sont croisés&nbsp;? Après la course, retrouve les runners qui ont partagé ton parcours et envoie-leur un Wave.</p>
-          <div class="actions"><a class="btn cobalt" href="https://testflight.apple.com/join/s9TwKQZC"><svg aria-hidden="true"><use href="#phone"/></svg>Essayer sur iPhone</a><a class="text-link" href="/android/">Version Android</a></div>
-          <p class="fine">Bêta · 18 ans et plus</p>
+    <section class="front" aria-labelledby="hero-title">
+      <div class="wrap front-grid">
+        <div class="front-copy">
+          <p class="kicker"><i class="slashes" aria-hidden="true"></i>L’appli de running CrossRun</p>
+          <h1 id="hero-title">On court.<br>On se <em>recroise.</em></h1>
+          <p class="front-lead">Chaque sortie révèle un peu plus ta ville.</p>
+          <p class="front-note">Enregistre ta course, explore de nouvelles rues et garde une carte de ta sortie.</p>
+          <div class="front-actions"><a class="btn cobalt" href="https://testflight.apple.com/join/s9TwKQZC"><svg aria-hidden="true"><use href="#phone"/></svg>iPhone · TestFlight</a><a class="text-link" href="/android/">Android · Bêta</a></div>
+          <p class="fine">Bêta gratuite · 18 ans et plus</p>
         </div>
+        <figure class="front-stage">
+          <picture class="front-photo"><source media="(max-width: 700px)" srcset="assets/croisette-760.webp"><img src="assets/croisette.webp" width="1440" height="1080" alt="" fetchpriority="low"></picture>
+          <a class="front-phone zoom" href="assets/explorer-illustre-baie.webp" data-caption="Explorer illustré · Cannes" aria-label="Agrandir Explorer illustré à Cannes">
+            <img src="assets/explorer-illustre-baie.webp" width="580" height="1254" alt="Carte Explorer illustré de Cannes : les rues parcourues s’illuminent autour de la baie." fetchpriority="high">
+          </a>
+          <figcaption class="front-label"><span>01 / EXPLORER</span><strong>Cannes</strong><small>Vue illustrée dans CrossRun</small></figcaption>
+        </figure>
       </div>
     </section>
-    <section class="intro-strip" aria-labelledby="intro-title">
-      <div class="wrap intro-inner"><h2 id="intro-title">Plus qu’une course.<br><em>Une nouvelle aventure.</em></h2><p>Enregistre tes runs, explore ta ville, relève des défis et retrouve les runners que tu as croisés. <strong>Tout dans une seule appli, 100 % gratuite.</strong></p></div>
+    <section class="run-prints" id="partager" aria-labelledby="share-title">
+      <div class="wrap prints-grid">
+        <div class="prints-copy">
+          <p class="kicker pale"><i class="slashes" aria-hidden="true"></i>02 / Après la course</p>
+          <h2 id="share-title">Une course.<br><em>Deux styles.</em></h2>
+          <p>Cannes, 5,32 km. La même sortie en deux versions : Color pour les chiffres qui claquent, City pour mettre la ville en vedette.</p>
+          <a class="text-link" href="assets/cartes-fin-couleur-hd.webp">Voir les autres styles</a>
+        </div>
+        <div class="prints-pair">
+          <figure><div class="print-window print-color"><svg class="print-art" viewBox="309 306 361 439" role="img" aria-label="Détail de Run Color, vert vif, avec la distance de 5,32 km."><defs><clipPath id="crop-color" clipPathUnits="userSpaceOnUse"><polygon points="373,316 474,325 474,344 647,367 613,723 605,726 326,697 363,339 369,337"/></clipPath></defs><image href="assets/cartes-fin-couleur-hd.webp" width="700" height="760" clip-path="url(#crop-color)"/></svg></div><figcaption><span>01</span> Color</figcaption></figure>
+          <figure><div class="print-window print-city"><svg class="print-art" viewBox="28 363 304 369" role="img" aria-label="Détail de CrossRun City : la carte de Cannes et les statistiques de la sortie."><defs><clipPath id="crop-city" clipPathUnits="userSpaceOnUse"><polygon points="47,382 133,373 134,389 288,378 292,385 319,691 314,695 71,720 67,713 40,409 47,404"/></clipPath></defs><image href="assets/cartes-fin-couleur-hd.webp" width="700" height="760" clip-path="url(#crop-city)"/></svg></div><figcaption><span>02</span> CrossRun City</figcaption></figure>
+        </div>
+      </div>
     </section>
     <section class="product" id="fonctionnalites" aria-labelledby="app-title">
       <div class="wrap section">
@@ -67,10 +85,7 @@
             <p>Retrouve tes tracés sur la carte classique. En vue illustrée, prends de la hauteur sur Cannes. Les rues que tu as parcourues apparaissent en couleur, les quartiers à découvrir restent dans l’ombre.</p>
             <a class="text-link" href="#parcours">Préparer ma prochaine sortie</a>
           </div>
-          <div class="screen-pair">
-            <figure><a class="screen zoom" href="assets/crossrun-capture-explorer-reel.webp?v=4" data-caption="Explorer classique · Cannes" aria-label="Agrandir Explorer classique"><img src="assets/crossrun-capture-explorer-reel.webp?v=4" alt="Explorer classique à Cannes, avec les rues et les traces des sorties." width="360" height="779" loading="lazy"></a><figcaption>Explorer classique</figcaption></figure>
-            <figure><a class="screen zoom" href="assets/explorer-illustre-baie.webp" data-caption="Explorer illustré · Cannes vue de haut" aria-label="Agrandir Explorer illustré"><img src="assets/explorer-illustre-baie.webp" alt="Cannes vue de haut, avec la Croisette et les rues explorées en couleur. Les quartiers alentour sont dans l’ombre." width="580" height="1254" loading="lazy"></a><figcaption>Explorer illustré</figcaption></figure>
-          </div>
+          <figure class="classic-screen"><a class="screen zoom" href="assets/crossrun-capture-explorer-reel.webp?v=4" data-caption="Explorer classique · Cannes" aria-label="Agrandir Explorer classique"><img src="assets/crossrun-capture-explorer-reel.webp?v=4" alt="Écran Explorer classique avec les traces à Cannes." width="360" height="779" loading="lazy"></a><figcaption>Explorer classique · Cannes</figcaption></figure>
         </div>
 
         <section class="expeditions" id="defis" aria-labelledby="exp-title">
@@ -88,72 +103,28 @@
         </section>
         <div class="features">
           <article id="parcours"><a class="zoom" href="assets/gps.webp" data-caption="Exemple de guidage à la Croix des Gardes" aria-label="Agrandir l’exemple de guidage GPS"><img src="assets/gps.webp" width="1080" height="760" loading="lazy" alt="Exemple de boucle avec une indication de direction à la Croix des Gardes."></a><h3>Guidage GPS</h3><p>Trouve une boucle, trace ton parcours ou importe un GPX. Suis ensuite ton itinéraire pendant la sortie.</p></article>
-          <article id="progression"><a class="zoom" href="assets/coach.webp" data-caption="Lina et un exemple de semaine pour préparer un 10 km" aria-label="Agrandir l’exemple de programme"><img src="assets/coach.webp" width="1080" height="760" loading="lazy" alt="Lina et un exemple de semaine avec trois séances de course."></a><h3>Ton coach</h3><p>Choisis une distance et tes jours de course. Retrouve tes séances dans le calendrier pour préparer ton objectif.</p></article>
+          <article id="progression"><div class="coach-window"><img src="assets/crossrun-coach-programme-apercu.webp" alt="Exemple de semaine pour préparer un 10 km avec trois séances." width="1080" height="760" loading="lazy"></div><h3>Ta prochaine séance</h3><p>Choisis ton objectif et tes jours de course. Ton plan te montre quoi courir cette semaine.</p></article>
         </div>
-        <section class="gps-art feature-panel" id="art-gps" aria-labelledby="art-title">
-          <div class="panel-copy"><p class="kicker"><i class="slashes" aria-hidden="true"></i>Art GPS · En bêta</p><h2 id="art-title">À toi de<br><em>dessiner.</em></h2><p>Transforme une sortie en création. Imagine ton propre dessin sur la carte, prépare ton parcours sur les rues et chemins, puis réalise-le en courant.</p><ol class="art-steps"><li>Crée ton dessin</li><li>Prépare ton itinéraire ou importe un GPX</li><li>Fais vivre ton dessin avec tes kilomètres</li></ol></div>
-          <figure class="art-demo" aria-labelledby="art-caption">
-            <svg class="art-map" viewBox="0 0 520 342" role="img" aria-label="Schéma de principe : une trace bleue en forme de cœur suit les rues d’une carte stylisée. Ce n’est pas un itinéraire réel.">
-              <rect width="520" height="342" rx="18" fill="#eaf1f7"/>
-              <g stroke="#d6e2ec" stroke-width="22" fill="none"><path d="M0 50H520M0 110H520M0 170H520M0 230H520M0 290H520M60 0V342M140 0V342M220 0V342M300 0V342M380 0V342M460 0V342"/><path d="M0 150 150 0M150 342 490 2M350 342 520 172M140 170 260 290 380 170"/></g>
-              <g stroke="#fff" stroke-width="13" fill="none"><path d="M0 50H520M0 110H520M0 170H520M0 230H520M0 290H520M60 0V342M140 0V342M220 0V342M300 0V342M380 0V342M460 0V342"/><path d="M0 150 150 0M150 342 490 2M350 342 520 172M140 170 260 290 380 170"/></g>
-              <path d="M140 110V50H220V110H300V50H380V170L300 250L260 290L220 250L140 170Z" fill="none" stroke="#c2d3ff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-              <path class="art-route" d="M140 110V50H220V110H300V50H380V170L300 250L260 290L220 250L140 170Z" pathLength="1" fill="none" stroke="#173fec" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-              <circle cx="140" cy="110" r="8" fill="#173fec" stroke="#fff" stroke-width="3"/>
-            </svg>
-            <figcaption id="art-caption">Schéma de principe · Imagine ton propre dessin, pas un parcours imposé.</figcaption>
-          </figure>
-        </section>
+        <aside class="art-note" id="art-gps"><strong>Art GPS · En bêta</strong><p>Crée ton propre dessin sur les rues et chemins, puis cours l’itinéraire.</p></aside>
 
       </div>
     </section>
     <section id="principe" class="wrap section meet" aria-labelledby="meet-title">
       <div class="meet-heading"><p class="kicker"><i class="slashes" aria-hidden="true"></i>Le croisement</p><h2 id="meet-title">Un bout de chemin<br><em>en commun.</em></h2></div>
-      <div class="meet-text">
-        <p>Tu as croisé Lina sur la Croisette. <strong>Vous avez couru un kilomètre ensemble.</strong> Après ta sortie, CrossRun te montre où vos deux parcours se rejoignent.</p>
-        <p>Avec le <strong>mode filles</strong>, si tu le souhaites, seules les autres coureuses peuvent découvrir ton profil lors de nouveaux croisements. Tu peux activer cette option dès l’inscription ou dans tes réglages de confidentialité. Les contacts déjà acceptés gardent leur accès.</p>
+      <div class="meet-text" id="wave">
+        <p>Vous avez partagé <strong>1 km</strong> ? Envoie un Wave. Si l’autre personne accepte, vous pouvez discuter.</p>
+        <p class="wave-privacy">Le mode filles réserve la découverte du profil aux autres coureuses, lors des nouveaux croisements. <a class="text-link" href="/confidentialite/">Options de confidentialité</a></p>
       </div>
       <figure class="map" id="croisements">
         <a class="zoom" href="assets/croisette-plan-hd.webp" data-caption="Ton parcours et celui de Lina partagent un kilomètre sur la promenade de la Croisette." aria-label="Agrandir la carte des deux parcours"><img src="assets/croisette-plan.webp" width="1000" height="675" loading="lazy" alt="Sur le plan de Cannes, ta boucle bleue et la boucle corail de Lina longent ensemble la plage de la Croisette, puis se séparent près du Martinez."><span class="zoom-mark"><svg aria-hidden="true"><use href="#expand"/></svg></span></a>
         <figcaption><span><b class="swatch blue"></b>Ton parcours · 4,27 km</span><span><b class="swatch coral"></b>Le parcours de Lina · 2,81 km</span><small class="map-credit">Fond de carte et tracés <a href="https://www.openstreetmap.org/copyright">© les contributeurs d’OpenStreetMap</a> · <a href="https://openmaptiles.org/">OpenMapTiles</a> / <a href="https://openfreemap.org/">OpenFreeMap</a></small></figcaption>
       </figure>
-      <div class="wave-demo" id="wave">
-        <p class="kicker pale">Démo interactive</p>
-        <div class="wave-mark" aria-hidden="true"><svg><use href="#wave-icon"/></svg></div>
-        <div id="demo-content" aria-live="polite" aria-atomic="true">
-          <h3 id="demo-title">Un Wave pour Lina&nbsp;?</h3>
-          <p id="demo-text">Envie de la recroiser ? Envoie-lui un Wave. Si elle accepte, la conversation s’ouvre.</p>
-          <div class="wave-thread" id="demo-chat" hidden>
-            <p class="bubble outgoing"><strong>Toi</strong>Salut Lina ! Je retourne courir dimanche matin. Ça te dit qu’on fasse un tour ensemble ?</p>
-            <p class="bubble incoming"><strong>Lina</strong>Avec plaisir ! On se retrouve à 9 h sur la Croisette ?</p>
-          </div>
-        </div>
-        <button class="btn white" id="demo-action" type="button" hidden><svg aria-hidden="true"><use href="#wave-icon"/></svg><span>Essayer le Wave avec Lina</span></button>
-      </div>
-    </section>
-    <section class="share-band" id="partager" aria-labelledby="share-title">
-      <div class="wrap section share">
-        <div class="share-copy">
-          <p class="kicker"><i class="slashes" aria-hidden="true"></i>Différentes cartes à partager</p>
-          <h2 id="share-title">Ton run<br><em>à la carte.</em></h2>
-          <p>Après ta course, choisis le style qui te plaît. Voici plusieurs cartes pour une même sortie de 5,32 km sur la Croisette.</p>
-        </div>
-        <figure class="share-stack">
-          <a class="zoom" href="assets/cartes-fin-couleur-hd.webp" data-caption="Solar, Horizon, Run City et Run Color · Cannes, 5,32 km" aria-label="Agrandir les quatre cartes de la même sortie à Cannes">
-            <img src="assets/cartes-fin-couleur.webp" width="875" height="950" alt="Quatre cartes superposées pour une sortie de 5,32 km à Cannes, avec Run Color en vert vif au premier plan." loading="lazy">
-            <span class="zoom-mark"><svg aria-hidden="true"><use href="#expand"/></svg></span>
-          </a>
-          <figcaption aria-label="Styles de cartes">
-            <span class="solar">Solar</span><span class="horizon">Horizon</span><span class="city">Run City</span><span class="color">Run Color</span>
-          </figcaption>
-        </figure>
-      </div>
     </section>
     <section class="install" id="telecharger" aria-labelledby="install-title"><div class="wrap install-inner">
       <div><p class="kicker pale"><i class="slashes" aria-hidden="true"></i>Télécharger CrossRun</p><h2 id="install-title">On s’est croisé<br><em>sur CrossRun.</em></h2></div>
-      <div class="install-actions"><a class="btn white" href="https://testflight.apple.com/join/s9TwKQZC"><svg aria-hidden="true"><use href="#phone"/></svg>iPhone · TestFlight</a><a class="btn outline" href="/android/"><svg aria-hidden="true"><use href="#download"/></svg>Android · Version de test</a><p class="fine"><strong>Application 100 % gratuite</strong> · Bêta · 18 ans et plus</p></div>
+      <div class="install-actions"><a class="btn white" href="https://testflight.apple.com/join/s9TwKQZC"><svg aria-hidden="true"><use href="#phone"/></svg>iPhone · TestFlight</a><a class="btn outline" href="/android/"><svg aria-hidden="true"><use href="#download"/></svg>Android · Version de test</a><p class="fine"><strong>Fonctions de course gratuites</strong> · Bêta · 18 ans et plus</p></div>
     </div></section>
-    <aside class="wrap" aria-label="Confidentialité"><p class="fine"><strong>Confidentialité.</strong> Si tu le souhaites, masque les zones de départ et d’arrivée de tes parcours sur un rayon de 200 m. Les échanges après un croisement nécessitent l’accord des deux runners. <a href="/confidentialite/">En savoir plus</a>.</p></aside>
+    <aside class="wrap end-privacy" aria-label="Confidentialité"><p class="fine"><strong>Confidentialité.</strong> Si tu le souhaites, masque les zones de départ et d’arrivée de tes parcours sur les cartes que tu partages. Les échanges après un croisement nécessitent l’accord des deux runners. <a href="/confidentialite/">En savoir plus</a>.</p></aside>
   </main>
   <footer class="wrap footer"><div class="foot-brand"><img src="assets/crossrun-logo.svg" width="1540" height="224" alt="CrossRun app"></div>
     <nav aria-label="Informations"><a href="/decouvrir/">Découvrir CrossRun</a><a href="/decouvrir/#questions">Questions fréquentes</a><a href="/assistance/">Assistance</a><a href="/confidentialite/">Confidentialité</a><a href="/regles/">Règles de la communauté</a><a href="/age/">18 ans et plus</a><a href="mailto:contact@crossrunapp.fr">Contact</a></nav></footer>

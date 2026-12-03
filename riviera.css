@@ -176,3 +176,65 @@ svg.art-map{display:block;width:100%;height:auto;stroke:initial;stroke-width:ini
  .sync-options>div{padding:14px}
 }
 @media(prefers-reduced-motion:reduce){.art-demo.is-entering .art-route{animation:none!important}}
+
+/* Product-first homepage. Keep the existing Riviera brand, fonts and navigation. */
+.front{background:#edf3fb;padding:clamp(28px,5vw,70px) 0}
+.front-grid{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(25px,4vw,70px);align-items:center}
+.front-copy{min-width:0}
+.front h1{font-size:clamp(3.55rem,7.1vw,8.5rem);line-height:.84;margin:18px 0 23px;text-wrap:balance}
+.front-lead{font-size:clamp(1.16rem,2vw,1.58rem);line-height:1.24;font-weight:780;max-width:26ch}
+.front-note{font-size:1.03rem;line-height:1.48;color:#384757;margin-top:10px;max-width:36ch}
+.front-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:23px}
+.front-stage{position:relative;isolation:isolate;display:grid;justify-items:end;align-items:center;padding:clamp(20px,4vw,59px);min-height:500px;background:#102441;border-radius:20px;overflow:hidden}
+.front-photo,.front-photo img,.front-stage::after{position:absolute;inset:0;width:100%;height:100%}
+.front-photo{z-index:-3}
+.front-photo img{object-fit:cover;object-position:55% 52%}
+.front-stage::after{content:"";z-index:-2;background:linear-gradient(15deg,#091b32eb 2%,#132a4377 35%,#10244505 70%),linear-gradient(90deg,transparent 35%,#0b1936aa)}
+.front-phone{position:relative;display:block;width:min(51%,240px);border:6px solid #131f2e;border-radius:clamp(18px,3vw,30px);overflow:hidden;background:#10243a;box-shadow:0 12px 32px #071a30a8,0 0 0 1px #e8f4ff99}
+.front-phone img{width:100%;height:auto;aspect-ratio:580/1254}
+.front-label{position:absolute;bottom:clamp(20px,4.2vw,60px);left:clamp(18px,3vw,48px);display:grid;align-content:end;gap:4px;color:#fff;text-shadow:0 2px 6px #000b}
+.front-label span{font-size:.67rem;font-weight:800;letter-spacing:.13em;color:#d4efff}
+.front-label strong{font:800 clamp(1.9rem,4vw,4rem)/.95 var(--display);text-transform:uppercase}
+.front-label small{font-size:.8rem;color:#fff}
+.run-prints{background:#101a31;color:white}
+.prints-grid{padding-block:clamp(38px,6vw,82px);display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(24px,5vw,75px);align-items:center}
+.prints-copy h2{margin:12px 0 16px}
+.prints-copy h2 em{color:#caff3d}
+.prints-copy p:not(.kicker){max-width:38ch;color:#e3eafa;line-height:1.52;margin-bottom:16px}
+.prints-copy a{color:#e4ff9d}
+.prints-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2.1vw,26px)}
+.prints-pair figure{min-width:0}
+.print-window{position:relative;overflow:hidden;aspect-ratio:4/5;border-radius:12px;background:#203c75;border:1px solid #9cadca44}
+.prints-pair figcaption{padding:10px 0 0;font-weight:750;color:#fff}
+.prints-pair figcaption span{color:#a7bacd;font-size:.73rem;margin-right:5px}
+.classic-screen{width:min(54%,238px);justify-self:center;text-align:center}
+.classic-screen .screen{display:block;width:100%;margin:0}
+.classic-screen figcaption{margin-top:11px;color:#34475c;font-size:.87rem;font-weight:650}
+.coach-window{position:relative;overflow:hidden;aspect-ratio:1080/760;border-radius:12px;background:#ddebf7}
+.coach-window img{position:absolute;width:178%;max-width:none;height:auto;left:-88%;top:-36%}
+.art-note{padding:23px 0 0;margin-top:30px;border-top:1px solid #ccd9e8;color:#34475c}
+.art-note strong{color:#193bb7}
+.art-note p{margin-top:4px}
+.meet .wave-privacy{margin-top:12px;font-size:.94rem}
+.end-privacy{padding-block:15px 25px}
+@media(max-width:760px){
+ .front{padding:24px 0 25px}
+ .front-grid{grid-template-columns:minmax(0,1fr);gap:18px}
+ .front h1{font-size:clamp(3.35rem,12.2vw,5.6rem);margin:12px 0 13px}
+ .front-note{margin-top:6px;font-size:.98rem}
+ .front-actions{margin-top:15px}
+ .front-stage{min-height:0;padding:16px 21px;border-radius:15px}
+ .front-photo img{object-position:42% 48%}
+ .front-phone{width:43%;max-width:155px;border-width:4px}
+ .front-label{max-width:46%}
+ .prints-grid{grid-template-columns:minmax(0,1fr)}
+ .classic-screen{width:min(55%,215px)}
+ .features .coach-window{grid-row:span 2;align-self:center}
+}
+@media(max-width:400px){.features .coach-window{grid-row:auto}}
+/* Frame the two original card details without the neighbouring designs. */
+.print-window{aspect-ratio:4/4.86;background:radial-gradient(ellipse at 40% 42%,#25486b,#15223c 75%)}
+.coach-window{aspect-ratio:555/643;max-height:430px;max-width:372px;justify-self:center;width:100%}
+.coach-window img{width:194.6%;left:-90.1%;top:-7.46%}
+@media(max-width:350px){.front h1{font-size:clamp(2.78rem,13.4vw,3.35rem)}.front-actions{gap:7px 12px}.front-actions .btn{font-size:.87rem;padding-inline:12px}.front-actions .text-link{font-size:.88rem}}
+svg.print-art{display:block;width:100%;height:100%;stroke:none}
