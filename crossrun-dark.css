@@ -1,0 +1,153 @@
+/* CrossRun Riviera — secondary editorial pages; load after legacy CSS. */
+body.cr-riviera-dark {
+  color-scheme: dark;
+  --cr-bg: #0b1423;
+  --cr-panel: #152538;
+  --cr-panel-deep: #101e2e;
+  --cr-ink: #edf5fb;
+  --cr-muted: #aac2d9;
+  --cr-accent: #80ccfb;
+  --cr-accent-hover: #bce7ff;
+  --cr-line: #38536b;
+  --bg: var(--cr-bg);
+  --ink: var(--cr-ink);
+  --text: var(--cr-ink);
+  --muted: var(--cr-muted);
+  --line: var(--cr-line);
+  --blue: var(--cr-accent);
+  --blue-dark: var(--cr-accent);
+  --studio-ink: var(--cr-ink);
+  --studio-navy: var(--cr-panel-deep);
+  --studio-paper: var(--cr-bg);
+  --studio-line: var(--cr-line);
+  --studio-blue: var(--cr-accent);
+  background: radial-gradient(ellipse at 86% 0%, #142e49 0%, transparent 46rem), var(--cr-bg);
+  color: var(--cr-ink);
+}
+body.cr-riviera-dark :is(.studio-head,.site-header) {
+  color: var(--cr-ink);
+  background: #0b1423f2;
+  border-bottom-color: var(--cr-line);
+  box-shadow: 0 8px 24px #02091350;
+}
+body.cr-riviera-dark :is(.studio-foot,.site-footer) {
+  color: var(--cr-ink);
+  background: #08111e;
+  border-top: 1px solid var(--cr-line);
+}
+body.cr-riviera-dark.legal-page .site-header .brand { background-image: url('/assets/crossrun-logo-dark.svg'); }
+body.cr-riviera-dark :is(.studio-head,.site-header,.studio-foot,.site-footer) :is(nav a,.footer-links a,.studio-foot-links a) {
+  color: var(--cr-muted);
+}
+body.cr-riviera-dark :is(.studio-head,.site-header,.studio-foot,.site-footer) :is(nav a,.footer-links a,.studio-foot-links a):hover {
+  color: var(--cr-accent-hover);
+}
+body.cr-riviera-dark :is(a,button,summary):focus-visible {
+  outline: 2px solid var(--cr-accent-hover);
+  outline-offset: 4px;
+}
+body.cr-riviera-dark a.skip:focus { background: var(--cr-ink); color: var(--cr-bg); }
+body.cr-riviera-dark main :is(h1,h2,h3,h4,summary),
+body.cr-riviera-dark.studio-product .page-hero h1,
+body.cr-riviera-dark.legal-page .legal-hero h1,
+body.cr-riviera-dark.legal-page .legal-body :is(h2,h3,h4) {
+  color: var(--cr-ink);
+}
+body.cr-riviera-dark.studio-product .page-hero h1 em,
+body.cr-riviera-dark.studio-detail h1 em,
+body.cr-riviera-dark main :is(.eyebrow,.kicker,.route-option-label,.coach-roster-card span) {
+  color: var(--cr-accent);
+}
+body.cr-riviera-dark.studio-product .page-hero {
+  color: var(--cr-ink);
+  background: radial-gradient(ellipse at 85% 2%, #23476a 0%, transparent 65%), var(--cr-panel);
+  border: 1px solid var(--cr-line);
+}
+body.cr-riviera-dark.studio-product .page-hero .eyebrow { color: var(--cr-accent); }
+body.cr-riviera-dark main :is(.flow-card,.route-options-light .route-option,.route-option,.coach-roster-card,.milestone-card,.milestone-metric,.android-download-card,.android-step,.android-notes,.android-note-inner,.quiet-panel,.join,.faq-list details,.legal-body,.support-card,.discovery-map-card,.goal-pills li,.route-explainer,.page-contents) {
+  background: var(--cr-panel);
+  color: var(--cr-ink);
+  border-color: var(--cr-line);
+  box-shadow: 0 12px 32px #02091330;
+}
+body.cr-riviera-dark.studio-product main :is(.flow-card,.route-option,.coach-roster-card,.milestone-card,.android-step,.android-notes,.quiet-panel,.join,.faq-list details) :is(p,li),
+body.cr-riviera-dark.legal-page main :is(.legal-body,.legal-hero,.support-card,.page-contents) :is(p,ul,ol,li),
+body.cr-riviera-dark.studio-detail main :is(.exp-detail,.exp-finish) p:not(.kicker),
+body.cr-riviera-dark main :is(.page-hero,.section-heading,.discovery-map-copy,.coach-steps-copy,.milestone-copy,.story-copy,.android-notes) p {
+  color: var(--cr-muted);
+}
+body.cr-riviera-dark main :is(.text-link,.legal-body a,.page-contents a,.exp-return a,.check-list a),
+body.cr-riviera-dark.legal-page .legal-body a {
+  color: var(--cr-accent);
+  text-decoration-color: currentColor;
+}
+body.cr-riviera-dark main :is(.text-link,.legal-body a,.page-contents a,.exp-return a,.check-list a):hover {
+  color: var(--cr-accent-hover);
+}
+body.cr-riviera-dark main :is(.route-option-icon,.android-step > span,.note-symbol,.download-icon,.flow-number,.android-beta-pill) {
+  color: var(--cr-accent);
+  background: #203d56;
+}
+body.cr-riviera-dark main :is(.coach-roster-card img,.app-feature-visual,.guidance-banner,.studio-coach-showcase,.exp-detail figure,.exp-detail-stat) {
+  background: var(--cr-panel-deep);
+  border-color: var(--cr-line);
+}
+body.cr-riviera-dark.studio-detail .exp-modes {
+  background: var(--cr-panel);
+  border: 1px solid var(--cr-line);
+}
+body.cr-riviera-dark.studio-detail .exp-modes a { color: var(--cr-muted); }
+body.cr-riviera-dark.studio-detail .exp-modes a[aria-current] {
+  background: #294d6e;
+  color: var(--cr-ink);
+}
+body.cr-riviera-dark.studio-detail .exp-detail .exp-detail-stat {
+  background: radial-gradient(ellipse at 87% 14%, #284b72 0, transparent 70%), var(--cr-panel);
+}
+body.cr-riviera-dark.studio-detail .exp-detail .exp-detail-stat > strong {color:var(--cr-accent)}
+body.cr-riviera-dark :is(.studio-head .studio-download,.site-header .nav-button,main a.button:not(.secondary):not(.button-outline)),
+body.cr-riviera-dark.studio-product :is(.page-hero,.coach-cta,.android-layout) a.button:not(.secondary):not(.button-outline) {
+  background: var(--cr-accent);
+  color: var(--cr-bg);
+  border-color: var(--cr-accent);
+}
+body.cr-riviera-dark :is(.studio-head .studio-download,.site-header .nav-button,main a.button:not(.secondary):not(.button-outline)):hover,
+body.cr-riviera-dark.studio-product :is(.page-hero,.coach-cta,.android-layout) a.button:not(.secondary):not(.button-outline):hover {
+  background: var(--cr-accent-hover);
+  color: var(--cr-bg);
+}
+body.cr-riviera-dark main :is(a.button.secondary,a.button-outline,a.button.button-outline) {
+  background: var(--cr-panel);
+  color: var(--cr-accent);
+  border-color: var(--cr-line);
+}
+body.cr-riviera-dark main :is(a.button.secondary,a.button-outline,a.button.button-outline):hover {
+  background: #203d56;
+  color: var(--cr-accent-hover);
+  border-color: var(--cr-accent);
+}
+@media (prefers-reduced-motion: reduce) {
+  body.cr-riviera-dark :is(.route-option,.support-card,.coach-roster-card,.flow-card,.button) { transition: none; }
+  body.cr-riviera-dark :is(.route-option,.support-card,.coach-roster-card,.flow-card):hover { transform: none; }
+}
+
+/* Light specialist surfaces and the legacy mobile legal menu. */
+body.cr-riviera-dark.studio-product main :is(.coach-detail-premium,.coach-roster,.coach-showcase,.studio-plan,.group-story,.group-story-map,.steps-section,.app-feature-visual figcaption) {
+  background: var(--cr-panel-deep);
+  color: var(--cr-ink);
+  border-color: var(--cr-line);
+}
+body.cr-riviera-dark.studio-product main :is(.goal-pills span,.steps li > span,.route-guidance-icon,.guidance-crosshair,.check-list li::before) {
+  background: #203d56;
+  color: var(--cr-accent);
+  border-color: var(--cr-line);
+}
+body.cr-riviera-dark.legal-page .site-header .navigation nav a {
+  background: transparent;
+  color: var(--cr-muted);
+  border-color: var(--cr-line);
+}
+body.cr-riviera-dark.legal-page .site-header .navigation nav a:hover {
+  background: var(--cr-panel);
+  color: var(--cr-accent-hover);
+}
